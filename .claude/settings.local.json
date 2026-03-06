@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(think)",
+      "Skill(ask-me)",
+      "Skill(project)",
+      "Skill(setup)",
+      "Skill(weekly-review)",
+      "Skill(sync-progress)"
+    ]
+  }
+}
